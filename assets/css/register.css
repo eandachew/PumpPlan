@@ -21,7 +21,7 @@ a { color: var(--text);}
 .field label { display: block; margin-bottom: 0.3rem; font-weight: 600; }
 .field input { width: 100%; padding: 0.6rem; background: var(--panel); color: var(--text);
   border: 1px solid var(--border); border-radius: 4px; }
-input:focus-visible, button:focus-visible { outline: 3px solid #4c8dff: outline-offset: 2px; }
+input:focus-visible, button:focus-visible { outline: 3px solid #4c8dff; outline-offset: 2px; }
 .field .is-invalid { border: 2px solid var(--error); }
 .field .is-valid { border: 2px solid #198754;}
 .required, .error-message { color: var(--error); }
