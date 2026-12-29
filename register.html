@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--mobile scalling-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--desciption-->
+    <meta name="description" content="Create a PumpPlan account to start planning your workouts.">
+    <title>Sign Up - PumpPlan</title>
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!--favicon-->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+</head>
+
+<header>
+    <nav class="navbar navbar-expand-md site-nav" data-bs-theme="dark" aria-label="Main">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">PumpPlan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <!--highlight current page -->
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main> 
+    <div class="container">
+        <div class="row justify-content-center">
+        <!--responsive width, narrower column on larger screens - bootstrap-->
+        <section class="col-sm-10 col-md-8 col-lg-5 form-panel">
+            <h1> Sign Up </h1>
+            <!--success message, hidden until the form is valid -->
+            <div class="success" id="successMessage" role="status" tabindex="-1" hidden>Your details are valid. Welcome to PumpPlan! (Demo only: no account is saved.)</div>
+            <form id="registerForm" class="validate-form" novalidate>
+                <!--email-->
+                <div class="field">
+                    <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+                    <div class="error-message" id="email-error" aria-live="polite"></div>
+                </div>
+                <!--confirm email-->
+                <div class="field">
+                    <label for="emailConfirm">Email (again) <span class="required" aria-hidden="true">*</span></label>
+                    <input type="email" id="emailConfirm" name="emailConfirm" required data-match="email" aria-describedby="emailConfirm-error">
+                    <div class="error-message" id="emailConfirm-error" aria-live="polite"></div>
+                </div>
+                <!--username-->
+                <div class="field">
+                    <label for="username">Username <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="username" name="username" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+" autocomplete="username" data-hint="Use only letters, numbers and underscores." aria-describedby="username-error">
+                    <div class="error-message" id="username-error" aria-live="polite"></div>
+                </div>
+                <!--password & strength meter -->
+                <div class="field">
+                    <label for="password">Password <span class="required" aria-hidden="true">*</span></label>
+                    <input type="password" id="password" name="password" required minlength="8" pattern="(?=.*[A-Za-z])(?=.*[0-9]).*" autocomplete="new-password" data-hint="Include at least one letter and one number." aria-describedby="password-error">
+                    <div class="error-message" id="password-error" aria-live="polite"></div>
+                    <meter id="strength" min="0" max="4" value="0" aria-label="Password strength"></meter>
+                    <small id="strengthText">At least 8 characters, with a letter and a number.</small>
+                </div>
+                <!--confirm password-->
+                <div class="field">
+                    <label for="passwordConfirm">Password (again) <span class="required" aria-hidden="true">*</span></label>
+                    <input type="password" id="passwordConfirm" name="passwordConfirm" required data-match="password" autocomplete="new-password" aria-describedby="passwordConfirm-error">
+                    <div class="error-message" id="passwordConfirm-error" aria-live="polite"></div>
+                </div>
+                <!--show password option-->
+                <label class="check"><input type="checkbox" data-show="password,passwordConfirm"> Show password</label>
+                <button type="submit" class="btn-pump">Sign up</button>
+            </form>
+            <p class="switch">Already have an account? <a href="login.html">Login</a></p>
+        </section>
+    </div>
+</main>
