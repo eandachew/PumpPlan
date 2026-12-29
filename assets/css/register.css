@@ -1,0 +1,44 @@
+:root {
+    --red: #c8102e; --ink: #14213d; --bg: #eef1f6; --panel: #fff;
+    --text: #1c1c1c; --border: #7a8499; --error: #c8102e;
+}
+/*page layout*/
+body {display: flex; flex-direction: column; min-height: 100vh; margin:0;
+    background: var (--bg); color: var(--text); front-family: "Barlow", sans-serif; }
+main {flex: 1; padding: 3rem 0; }
+h1, .navbar-brand {font-family: "Barlow Condensed", sans-serif; font-weight: 700; }
+a { color: var(--text);}
+
+/*navbar*/
+.site-nav { background: var(--ink); border-bottom: 6px solid var(--red); }
+.navbar-brand { font-size: 1.8rem; }
+.theme-btn { align-self: center; margin-left: 1rem; padding: 0.3rem 0.8rem;
+    background: transparent; color: #fff; border: 1px solid #fff; border-radius: 4px; }
+
+/*form*/
+.form-panel { background: var (--panel); padding: 2rem; border-top: 6px solid var(--ink); border-radius: 8px; }
+.field { margin-bottom: 1rem; }
+.field label { display: block; margin-bottom: 0.3rem; font-weight: 600; }
+.field input { width: 100%; padding: 0.6rem; background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: 4px; }
+input:focus-visible, button:focus-visible { outline: 3px solid #4c8dff: outline-offset: 2px; }
+.field .is-invalid { border: 2px solid var(--error); }
+.field .is-valid { border: 2px solid #198754;}
+.required, .error-message { color: var(--error); }
+.error-message { font-size: 0.9rem; }
+meter { width: 100%; } /*password strength bar*/
+.check { display: block; margin-bottom: 1rem; }
+.btn-pump { width: 100%; padding: 0.7rem; background: var(--red); color: #fff;
+    border: none; border-radius: 4px; font-weight:600; }
+.btn-pump:hover { background: #9e0c24; }
+.success { margin-bottom: 1rem; padding: 1rem; background: #d1e7dd; color: #0a3622; border-radius: 4px; }
+.switch { margin-top: 1rem; text-align:center; }
+
+/* Footer and mobile */
+.site-footer  { background: var(--ink); color: #fff; text-align: center; padding: 1rem; }
+.site-footer p { margin: 0; }
+@media (max-width: 767px) {
+    main { padding: 1 rem 0; }
+    .form-panel { padding: 1.25rem; }
+    .theme-btn { margin: 0.5rem 0; }
+}
