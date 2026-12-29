@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--description & title-->
+    <meta name="description" content="Contact Pumplan with questions about workout plans and memberships.">
+    <title>Contact Us | PumpPlan</title>
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!--favicon-->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+</head>
+
+    <header>
+        <nav class="navbar navbar-expand-md site-nav" data-bs-theme="dark" aria-label="Main">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">PumpPlan</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+                    </ul>
+                    <button type="button" class="btn btn-outline-light btn-sm ms-md-3" id="themeToggle">Dark mode</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="row justify-content-center">
+                <section class="col-sm-10 col-md-8 col-lg-5 form-panel">
+                    <h1>Contact us</h1>
+                    <div class="success" id="successMessage" role="status" tabindex="-1" hidden>Thanks, your message passed all checks. (Demo only: nothing is sent.)</div>
+                    <form id="contactForm" class="validate-form" novalidate>
+                        <!--name-->
+                        <div class="field">
+                            <label for="name">Name <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" required minlength="2" autocomplete="name" aria-describedby="name-error">
+                            <div class="error-message" id="name-error" aria-live="polite"></div>
+                        </div>
+                        <!--email-->
+                        <div class="field">
+                            <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+                            <div class="error-message" id="email-error" aria-live="polite"></div>
+                        </div>
+                        <!--message-->
+                        <div class="field">
+                            <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" required minlength="10" maxlength="500" aria-describedby="message-error"></textarea>
+                            <div class="error-message" id="message-error" aria-live="polite"></div>
+                            <small id="charCount">0/500 characters</small>
+                        </div>
+                        <button type="submit" class="btn-pump">Send message</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer text-center py-3">
+        <p class="mb-0">&copy; 2026 PumpPlan</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
