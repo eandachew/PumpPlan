@@ -1,0 +1,76 @@
+
+/* General styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+/* Navigation */
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+
+/* Hero section */
+
+.hero-section {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    ),
+    url("../images/gym-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 20px;
+}
+
+
+/* About section */
+
+.section-description {
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+
+/* Feature cards */
+
+.card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Call to action */
+
+.cta-section {
+    background-color: #198754;
+}
+
+
+/* Footer */
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-link:hover {
+    color: #198754;
+}
