@@ -21,7 +21,7 @@ body {
         rgba(0, 0, 0, 0.7),
         rgba(0, 0, 0, 0.7)
     ),
-    url("../images/gym-background.jpg");
+    url("../images/gym-background.jpeg");
 
     background-size: cover;
     background-position: center;
@@ -63,7 +63,8 @@ body {
 }
 
 
-/* Footer */
+
+/* Footer navigation links */
 
 .footer-link {
     color: white;
@@ -72,5 +73,30 @@ body {
 }
 
 .footer-link:hover {
-    color: #198754;
+    color: #39ff14;
+}
+
+/* Social media icons */
+
+#social-networks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#social-networks li a {
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Social media hover effect */
+
+#social-networks li a:hover {
+    color: #39ff14;
 }
