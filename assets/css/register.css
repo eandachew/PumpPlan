@@ -30,7 +30,7 @@ meter { width: 100%; } /*password strength bar*/
 .check { display: block; margin-bottom: 1rem; }
 .btn-pump { width: 100%; padding: 0.7rem; background: var(--red); color: #fff;
   border: none; border-radius: 4px; font-weight:600; }
-.btn-pump:hover { background: #9e0c24; }
+.btn-pump:hover { background: #198754; }
 .success { margin-bottom: 1rem; padding: 1rem; background: #d1e7dd; color: #0a3622; border-radius: 4px; }
 .switch { margin-top: 1rem; text-align:center; }
 
