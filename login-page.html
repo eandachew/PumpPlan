@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--description & title-->
+    <meta name="description" content="Log in to your PumpPlan account.">
+    <title>Login | PumpPlan</title>
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="assets/css/login.css">
+    <!--favicon-->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            PumpPlan
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent"
+                aria-controls="navbarContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about-page.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="workouts-page.html">Workouts</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact-page.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="ms-lg-3">
+                <a href="login-page.html" class="btn btn-outline-light me-2">
+                    Login
+                </a>
+
+                <a href="registration-page.html" class="btn btn-success">
+                    Sign Up
+                </a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+    </header>
+
+    <main> 
+        <div class="container">
+            <div class="row justify-content-center">
+                <section class="col-sm-10 col-md-8 col-lg-5 form-panel">
+                    <h1>Login</h1>
+                    <div class="success" id="successMessage" role="status" tabindex="-1" hidden>Login details accepted.</div>
+                    <form id="loginForm" class="validate-form" novalidate>
+                        <!--username/email-->
+                        <div class="field">
+                            <label for="login">Username or email <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="login" name="login" required autocomplete="username" aria-describedby="login-error">
+                            <div class="error-message" id="login-error" aria-live="polite"></div>
+                        </div>
+                        <!--password-->
+                        <div class="field">
+                            <label for="password">Password <span class="required" aria-hidden="true">*</span></label>
+                            <input type="password" id="password" name="password" required autocomplete="current-password" aria-describedby="password-error">
+                            <div class="error-message" id="password-error" aria-live="polite"></div>
+                        </div>
+                        <!--options-->
+                        <label class="check"><input type="checkbox" data-show="password"> Show password</label>
+                        <label class="check"><input type="checkbox" id="remember"> Remember me</label>
+                        <button type="submit" class="btn-pump">Login</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Website footer -->
+<footer class="bg-dark text-white text-center py-4">
+
+    <div class="container">
+
+        <!-- Website name -->
+        <h5 class="fw-bold">PumpPlan</h5>
+
+        <p class="mb-3">
+            Plan your workouts. Build your strength.
+        </p>
+
+        <!-- Footer navigation links -->
+        <div class="mb-3">
+
+            <a href="about-page.html" class="footer-link">About</a>
+
+            <a href="contact-page.html" class="footer-link">Contact</a>
+
+            <a href="workouts-page.html" class="footer-link">Workouts</a>
+
+        </div>
+
+        <!-- Social media links -->
+        <ul id="social-networks">
+
+            <!-- Facebook -->
+            <li>
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit Facebook (opens in a new tab)">
+                    <i class="bi bi-facebook"></i>
+                </a>
+            </li>
+
+            <!-- Instagram -->
+            <li>
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit Instagram (opens in a new tab)">
+                    <i class="bi bi-instagram"></i>
+                </a>
+            </li>
+
+            <!-- TikTok -->
+            <li>
+                <a href="https://www.tiktok.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit TikTok (opens in a new tab)">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Copyright information -->
+        <p class="small mb-0 mt-3">
+            &copy; 2026 PumpPlan. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/login.js"></script>
+</body>
+</html>
