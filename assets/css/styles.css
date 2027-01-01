@@ -13,6 +13,29 @@ body {
     font-size: 25px;
 }
 
+/* Navigation link hover colour */
+
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #20c997 !important;
+}
+/* Login button hover */
+.navbar .btn-outline-success:hover {
+    background-color: #20c997;
+    border-color: #20c997;
+    color: white;
+}
+
+/* Sign Up button hover */
+.navbar .btn-success:hover {
+    background-color: #146c43;
+    border-color: #146c43;
+    color: white;
+}
+
 
 /* Hero section */
 
