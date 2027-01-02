@@ -77,3 +77,96 @@ body{
 	color: var(--primary-color);
 	font-weight: 700;
 }
+
+/*Cart Buttons & Summary*/
+.remove-btn{
+	background-color: #ffffff;
+	color: #dc2626;
+	border: 1px solid #dc2626;
+	border-radius: 6px;
+	padding: 5px 12px;
+	font-size: 13px;
+	font-weight: 700;
+}
+
+.remove-btn:hover{
+	background-color: #dc2626;
+	color: #ffffff;
+}
+
+.cart-summary{
+	border-top: 1px solid var(--border-color);
+}
+
+.cart-total-text{
+	font-size: 22px;
+	font-weight: 700;
+	color: var(--primary-color);
+}
+
+.primary-btn{
+	background-color: var(--accent-color);
+	color: #ffffff;
+	border: none;
+	border-radius: 8px;
+	padding: 10px 22px;
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.primary-btn:hover{
+	background-color: var(--accent-hover);
+	color: #ffffff;
+}
+
+.secondary-btn{
+	background-color: #ffffff;
+	color: var(--primary-color);
+	border: 1px solid var(--primary-color);
+	border-radius: 8px;
+	padding: 10px 20px;
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.secondary-btn:hover{
+	background-color: var(--primary-color);
+	color: #ffffff;
+}
+
+/* Footer navigation links */
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-link:hover {
+    color: #39ff14;
+}
+
+/* Social media icons */
+
+#social-networks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#social-networks li a {
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Social media hover effect */
+
+#social-networks li a:hover {
+    color: #39ff14;
+}
