@@ -77,8 +77,8 @@ body{
 /*Cart Buttons & Summary*/
 .remove-btn{
 	background-color: #ffffff;
-	color: #dc2626;
-	border: 1px solid #dc2626;
+	color: #198754;
+	border: 1px solid #198754;
 	border-radius: 6px;
 	padding: 5px 12px;
 	font-size: 13px;
@@ -86,7 +86,7 @@ body{
 }
 
 .remove-btn:hover{
-	background-color: #dc2626;
+	background-color: #198754;
 	color: #ffffff;
 }
 
@@ -101,7 +101,7 @@ body{
 }
 
 .primary-btn{
-	background-color: var(--accent-color);
+	background-color: #198754;
 	color: #ffffff;
 	border: none;
 	border-radius: 8px;
@@ -111,9 +111,9 @@ body{
 }
 
 .primary-btn:hover{
-	background-color: var(--accent-hover);
+	background-color: #011f12;
 	color: #ffffff;
-}
+}	
 
 .secondary-btn{
 	background-color: #ffffff;
