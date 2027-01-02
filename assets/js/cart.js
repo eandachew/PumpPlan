@@ -72,3 +72,6 @@ function checkoutCart() {
 	localStorage.removeItem("pumpPlanCart");
 	displayCart();
 }
+
+//Display cart items when the page loads
+displayCart();
