@@ -38,3 +38,29 @@ function updateWorkouts() {
 
 	resultsCount.textContent = "Showing " + visibleCount + " of " + cards.length + " workout plans";
 }
+
+//Web Storage helpers adapted from W3Schools HTML Web Storage API https://www.w3schools.com/html/html5_webstorage.asp
+//and W3Schools JSON.parse / JSON.stringify https://www.w3schools.com/js/js_json_parse.asp
+function getCart() {
+	var savedCart = localStorage.getItem("pumpPlanCart");
+	if (savedCart) {
+		return JSON.parse(savedCart);
+	}
+	return [];
+}
+
+function saveCart(cart) {
+	localStorage.setItem("pumpPlanCart", JSON.stringify(cart));
+}
+
+function updateCartLink() {
+	var cartLink = document.getElementById("cart-count-link");
+	var cart = getCart();
+	var totalItems = cart.length;
+
+	if (totalItems === 1) {
+		cartLink.textContent = "Cart (1 plan)";
+	} else {
+		cartLink.textContent = "Cart (" + totalItems + " plans)";
+	}
+}
