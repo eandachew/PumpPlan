@@ -103,3 +103,16 @@ function addToCart(button) {
 
 	saveCart(cart);
 	updateCartLink();
+    
+    //Brief visual confirmation using W3Schools setTimeout https://www.w3schools.com/jsref/met_win_settimeout.asp
+	button.textContent = "Added!";
+	button.classList.add("added");
+
+	setTimeout(function() {
+		button.textContent = "Add to Cart";
+		button.classList.remove("added");
+	}, 1200);
+}
+
+//Update cart counter when the page loads
+updateCartLink();
