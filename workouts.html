@@ -64,6 +64,44 @@
         </div>
     </div>
     </nav>
+    
+    <!--Workouts Page-->
+	<main class="container py-5">
+		<div class="page-header mb-4">
+			<h1>Our Workout Plans</h1>
+			<p class="mb-0">Choose a trainer-led programme tailored to your goals and add it to your cart.</p>
+		</div>
+
+		<!--Filter bar-->
+		<section class="filters-container p-4 mb-5">
+			<div class="row g-3 mb-3">
+				<div class="col-12 col-md-6">
+					<label for="category" class="form-label fw-semibold">Category</label>
+					<select id="category" class="form-select" onchange="updateWorkouts()">
+						<option value="all">All</option>
+						<option value="strength">Strength</option>
+						<option value="cardio">Cardio &amp; Conditioning</option>
+						<option value="mobility">Core &amp; Mobility</option>
+					</select>
+				</div>
+
+				<div class="col-12 col-md-6">
+					<label for="price-filter" class="form-label fw-semibold">Price</label>
+					<select id="price-filter" class="form-select" onchange="updateWorkouts()">
+						<option value="all">All prices</option>
+						<option value="under-30">Under €30</option>
+						<option value="30-50">€30 - €50</option>
+						<option value="over-50">Over €50</option>
+					</select>
+				</div>
+			</div>
+
+			<div class="filters-footer pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+				<span id="results-count">Showing 6 of 6 workout plans</span>
+				<a href="../cart/index.html" class="cart-status-link" id="cart-count-link">Cart (0 plans)</a>
+			</div>
+		</section>
+
     <!--Workouts grid-->
 		<section class="row g-4" id="workouts-grid">
 			<!--Card 1-->
