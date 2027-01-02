@@ -1,19 +1,42 @@
+<!--ALL IMAGES USED FOR WORKOUTS PAGE TAKEN FROM https://www.pexels.com/ AND ARE FREE USE-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Browse and filter trainer-led PumpPlan workout plans for strength, cardio, and mobility, and add your chosen plans to your cart.">
+    <title>PumpPlan - Workouts</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/workouts.css">
 </head>
 <body>
-    <!--Navigation bar-->
-	<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <!-- Bootstrap Icons -->
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="assets/css/home-page.css">
+    
+<!--Favicon-->
+            <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+            <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+            <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+
+
+</head>
+<body>
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
 
-        <a class="navbar-brand fw-bold" href="index.html">
-            PumpPlan
-        </a>
-
+        <a href="index.html" class="navbar-brand fw-bold">
+    <img src="assets/images/logo.jpeg"
+         alt="PumpPlan Logo"
+         width="40"
+         height="40"
+         class="me-2">
+    PumpPlan
+</a>
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#navbarContent"
@@ -43,6 +66,11 @@
                 <li class="nav-item">
                     <a class="nav-link" href="contact-page.html">Contact</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="cart.html">
+                        <i class="bi bi-cart3 me-1"></i> Cart
+                    </a>
+                </li>
 
                 <li class="nav-item">
                     <a class="nav-link" href="shopping-cart-page.htm">
@@ -65,5 +93,235 @@
         </div>
     </div>
 </nav>
+    
+    <!--Workouts Page-->
+	<main class="container py-5">
+		<div class="page-header mb-4">
+			<h1>Our Workout Plans</h1>
+			<p class="mb-0">Choose a trainer-led programme tailored to your goals and add it to your cart.</p>
+		</div>
+
+		<!--Filter bar-->
+		<section class="filters-container p-4 mb-5">
+			<div class="row g-3 mb-3">
+				<div class="col-12 col-md-6">
+					<label for="category" class="form-label fw-semibold">Category</label>
+					<select id="category" class="form-select" onchange="updateWorkouts()">
+						<option value="all">All</option>
+						<option value="strength">Strength</option>
+						<option value="cardio">Cardio &amp; Conditioning</option>
+						<option value="mobility">Core &amp; Mobility</option>
+					</select>
+				</div>
+
+				<div class="col-12 col-md-6">
+					<label for="price-filter" class="form-label fw-semibold">Price</label>
+					<select id="price-filter" class="form-select" onchange="updateWorkouts()">
+						<option value="all">All prices</option>
+						<option value="under-30">Under €30</option>
+						<option value="30-50">€30 - €50</option>
+						<option value="over-50">Over €50</option>
+					</select>
+				</div>
+			</div>
+
+			<div class="filters-footer pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+				<span id="results-count">Showing 6 of 6 workout plans</span>
+				<a href="cart.html" class="cart-status-link" id="cart-count-link">Cart (0 plans)</a>
+			</div>
+		</section>
+
+    <!--Workouts grid-->
+		<section class="row g-4" id="workouts-grid">
+			<!--Card 1-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card strength">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/7811530/pexels-photo-7811530.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Man standing near a barbell in the gym">
+						<span class="badge card-badge">Strength</span>
+						<span class="card-price-tag">€49</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Liam Byrne</div>
+						<h2 class="card-title h5">Strength &amp; Barbell Foundations</h2>
+						<p class="card-text">An 8-week progressive strength plan focused on squats, deadlifts, and bench press technique under trainer guidance.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 8 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+
+			<!--Card 2-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card cardio">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/4162455/pexels-photo-4162455.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Person holding a kettlebell in the gym">
+						<span class="badge card-badge">Cardio</span>
+						<span class="card-price-tag">€39</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Aoife Murphy</div>
+						<h2 class="card-title h5">Full-Body Kettlebell Conditioning</h2>
+						<p class="card-text">A high-energy kettlebell programme designed to build functional power, grip strength, and full-body endurance.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 6 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+
+			<!--Card 3-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card cardio">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/6455840/pexels-photo-6455840.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Man training on a treadmill in a gym">
+						<span class="badge card-badge">Cardio</span>
+						<span class="card-price-tag">€34</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Conor Walsh</div>
+						<h2 class="card-title h5">Cardio &amp; Endurance Accelerator</h2>
+						<p class="card-text">Structured treadmill and interval sessions tailored to increase stamina, improve pacing, and burn calories steadily.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 6 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+
+			<!--Card 4-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card mobility">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/6303764/pexels-photo-6303764.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Woman doing a forearm plank on a yoga mat">
+						<span class="badge card-badge">Core &amp; Mobility</span>
+						<span class="card-price-tag">€25</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Niamh Kelly</div>
+						<h2 class="card-title h5">Core &amp; Stability Sculpt</h2>
+						<p class="card-text">A guided bodyweight plan targeting abs, obliques, and lower-back stability that you can complete at home or in the gym.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 4 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+
+			<!--Card 5-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card mobility">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/7592989/pexels-photo-7592989.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Woman stretching while sitting on a yoga mat">
+						<span class="badge card-badge">Core &amp; Mobility</span>
+						<span class="card-price-tag">€19</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Siobhan O'Connor</div>
+						<h2 class="card-title h5">Mobility &amp; Yoga Recovery</h2>
+						<p class="card-text">Daily trainer-led stretching and mobility routines built to improve posture, joint health, and post-workout recovery.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 4 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+
+			<!--Card 6-->
+			<div class="col-12 col-md-6 col-lg-4 workout-card strength">
+				<article class="card h-100 custom-card">
+					<div class="card-media">
+						<img src="https://images.pexels.com/photos/35986382/pexels-photo-35986382.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Personal trainer assisting with a dumbbell workout">
+						<span class="badge card-badge">Strength</span>
+						<span class="card-price-tag">€69</span>
+					</div>
+					<div class="card-body">
+						<div class="card-trainer">Trainer: Coach Sean Gallagher</div>
+						<h2 class="card-title h5">1-on-1 Hypertrophy Coaching</h2>
+						<p class="card-text">A comprehensive muscle-building programme complete with weekly trainer check-ins, form reviews, and custom weight targets.</p>
+					</div>
+					<div class="card-footer d-flex justify-content-between align-items-center">
+						<span class="duration">Duration: 12 weeks</span>
+						<button type="button" class="btn cart-btn" onclick="addToCart(this)">Add to Cart</button>
+					</div>
+				</article>
+			</div>
+		</section>
+
+    <!-- Website footer -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <!-- Website name -->
+            <h5 class="fw-bold">PumpPlan</h5>
+
+            <p class="mb-3">
+            Plan your workouts. Build your strength.
+            </p>
+
+            <!-- Footer navigation links -->
+            <div class="mb-3">
+
+                <a href="about-page.html" class="footer-link">About</a>
+
+                <a href="contact-page.html" class="footer-link">Contact</a>
+
+                <a href="workouts.html" class="footer-link">Workouts</a>
+
+            </div>
+
+            <!-- Social media links -->
+            <ul id="social-networks">
+
+                <!-- Facebook -->
+                <li>
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit Facebook (opens in a new tab)">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                </li>
+
+                <!-- Instagram -->
+                <li>
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit Instagram (opens in a new tab)">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </li>
+
+                <!-- TikTok -->
+                <li>
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit TikTok (opens in a new tab)">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+                </li>
+
+        </ul>
+
+            <!-- Copyright information -->
+            <p class="small mb-0 mt-3">
+                &copy; 2026 PumpPlan. All rights reserved.
+         </p>
+
+        </div>
+    </footer>
+
+    <!--Bootstrap 5.3.8-->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="assets/js/workouts.js"></script>
 </body>
 </html>
