@@ -64,3 +64,42 @@ function updateCartLink() {
 		cartLink.textContent = "Cart (" + totalItems + " plans)";
 	}
 }
+
+//Add to Cart button adapted from W3Schools Toggle Class https://www.w3schools.com/howto/howto_js_toggle_class.asp
+function addToCart(button) {
+	var card = button.parentElement.parentElement;
+	var name = card.getElementsByClassName("card-title")[0].textContent;
+	var trainer = card.getElementsByClassName("card-trainer")[0].textContent.replace("Trainer: ", "");
+	var duration = card.getElementsByClassName("duration")[0].textContent.replace("Duration: ", "");
+	var priceText = card.getElementsByClassName("card-price-tag")[0].textContent;
+	var price = Number(priceText.replace("€", ""));
+
+	var cart = getCart();
+	var found = false;
+
+	//Check if this workout plan is already in the cart
+	for (var i = 0; i < cart.length; i++) {
+		if (cart[i].name === name) {
+			found = true;
+			break;
+		}
+	}
+
+	if (found === true) {
+		button.textContent = "Already in Cart";
+
+		setTimeout(function() {
+			button.textContent = "Add to Cart";
+		}, 1200);
+		return;
+	}
+
+	cart.push({
+		name: name,
+		trainer: trainer,
+		duration: duration,
+		price: price
+	});
+
+	saveCart(cart);
+	updateCartLink();
