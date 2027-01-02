@@ -20,6 +20,35 @@ body{
 	color: var(--text-dark);
 }
 
+/* Navigation */
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+/* Navigation link hover colour */
+
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #20c997 !important;
+}
+/* Login button hover */
+.navbar .btn-outline-success:hover {
+    background-color: #20c997;
+    border-color: #20c997;
+    color: white;
+}
+
+/* Sign Up button hover */
+.navbar .btn-success:hover {
+    background-color: #146c43;
+    border-color: #146c43;
+    color: white;
+}
+
 /*Card Grid*/
 .custom-card{
 	background-color: var(--card-bg);
@@ -105,4 +134,41 @@ body{
 .duration{
 	color: var(--text-muted);
 	font-weight: 600;
+}
+
+/* Footer navigation links */
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-link:hover {
+    color: #39ff14;
+}
+
+/* Social media icons */
+
+#social-networks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#social-networks li a {
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Social media hover effect */
+
+#social-networks li a:hover {
+    color: #39ff14;
 }
