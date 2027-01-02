@@ -1,0 +1,79 @@
+:root{
+	--main-font: Arial, sans-serif;
+	--primary-color: #1e293b;
+	--accent-color: #2563eb;
+	--accent-hover: #1d4ed8;
+	--bg-color: #f4f6f8;
+	--card-bg: #ffffff;
+	--footer-bg: #f8fafc;
+	--border-color: #e2e8f0;
+	--text-dark: #1f2937;
+	--text-muted: #64748b;
+}
+
+html{
+	overflow-y: scroll;
+}
+
+body{
+	background-color: var(--bg-color);
+	font-family: var(--main-font);
+	color: var(--text-dark);
+}
+
+/* Navigation */
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+/* Navigation link hover colour */
+
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #20c997 !important;
+}
+/* Login button hover */
+.navbar .btn-outline-success:hover {
+    background-color: #20c997;
+    border-color: #20c997;
+    color: white;
+}
+
+/*Page Header*/
+.page-header h1{
+	font-size: 34px;
+	font-weight: 700;
+	color: var(--primary-color);
+}
+
+.page-header p{
+	color: var(--text-muted);
+}
+
+/*Cart Card & Table*/
+.cart-card{
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-top: 4px solid var(--primary-color);
+	border-radius: 14px;
+	box-shadow: 0 4px 12px rgba(30, 41, 59, 0.06);
+}
+
+.empty-cart{
+	display: none;
+}
+
+.empty-cart p{
+	font-size: 16px;
+	color: var(--text-muted);
+}
+
+.cart-table th{
+	background-color: var(--footer-bg);
+	color: var(--primary-color);
+	font-weight: 700;
+}
